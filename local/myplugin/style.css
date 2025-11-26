@@ -1,0 +1,261 @@
+/* =========================
+   local/myplugin/style.css
+   Full Width Dashboard Layout (no max-width)
+   ========================= */
+
+/* ===== Base Layout ===== */
+html, body {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Remove Moodle container limits for this plugin ===== */
+body.path-local-myplugin .container,
+body.path-local-myplugin .container-fluid,
+body.path-local-myplugin #page,
+body.path-local-myplugin #region-main-box,
+body.path-local-myplugin #region-main,
+body.path-local-myplugin #page.drawers .main-inner {
+    max-width: none !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+}
+
+/* ===== Main Plugin Container ===== */
+.plugin-wrapper {
+    width: 100%;
+    margin: 0;
+    background: #ffffff;
+    padding: 50px clamp(30px, 4vw, 70px);
+    border-radius: 0;
+    box-shadow: none;
+    transition: all 0.3s ease;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* ===== Titles ===== */
+.plugin-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.plugin-subtitle {
+    text-align: center;
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* ===== Tabs Navigation ===== */
+.tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px 0;
+    border-bottom: 2px solid #e0e0e0;
+    gap: 10px;
+    width: 100%;
+}
+
+.tablink {
+    padding: 10px 24px;
+    text-decoration: none;
+    background: #f2f6fc;
+    border-radius: 8px 8px 0 0;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.tablink:hover {
+    background: #e1ecfa;
+}
+
+.tablink.active {
+    background: #0073e6;
+    color: #fff;
+    border-bottom: 2px solid #0073e6;
+}
+
+/* ===== Tab Content ===== */
+.tabcontent {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ===== Course Grid ===== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.card {
+    background: #f8f9fc;
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #ffffff;
+}
+
+.card h4 {
+    color: #0073e6;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 14px;
+    background: #0073e6;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #005bb5;
+}
+
+/* ===== Users Table ===== */
+.usertable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.usertable th, .usertable td {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px;
+    text-align: left;
+}
+
+.usertable th {
+    background: #f2f6fc;
+    color: #333;
+    font-weight: 600;
+}
+
+.usertable tr:hover {
+    background: #f9fbff;
+}
+
+.empty {
+    color: #888;
+    font-style: italic;
+    margin: 10px 0;
+}
+
+/* ===== Reports Dashboard ===== */
+.report-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.report-card {
+    background: #f8faff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.report-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.report-card h4 {
+    font-size: 18px;
+    color: #0073e6;
+    margin-bottom: 8px;
+}
+
+.big-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+    margin: 0;
+}
+
+/* ===== Footer ===== */
+.footer-note {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* ===== Charts & Analytics ===== */
+.chart-section {
+    margin-top: 35px;
+    padding: 25px;
+    background: #f9fbff;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.chart-section h4 {
+    text-align: center;
+    color: #0073e6;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.chart-section canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+.chart-container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 1024px) {
+    .plugin-wrapper {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .plugin-wrapper {
+        padding: 20px;
+    }
+}
